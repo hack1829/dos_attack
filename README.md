@@ -39,9 +39,8 @@ The author assumes **NO responsibility** for any misuse or damage caused by this
 ```bash
 # Clone the repository
 git clone https://github.com/hack1829/Dos_attack.git
-cd dos-tool
-
-# Install dependencies
+cd ~/Dos_attack
+#Install dependencies
 bash install.sh
 
 # Run the tool
