@@ -38,7 +38,7 @@ The author assumes **NO responsibility** for any misuse or damage caused by this
 
 ```bash
 # Clone the repository
-git clone https://github.com/hack1829/dos-tool.git
+git clone https://github.com/your-username/dos-tool.git
 cd dos-tool
 
 # Install dependencies
