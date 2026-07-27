@@ -4,23 +4,64 @@
 # This script is for learning about DDoS attacks and defense mechanisms.
 # Use it ONLY on your own local server or with explicit permission.
 #
-def legal_warning():
-    print("\n" + "="*60)
-    print("⚠️ تحذير قانوني ⚠️")
-    print("هذه الأداة للتعليم فقط. استخدامها دون إذن غير قانوني.")
-    print("أنت مسؤول قانونياً عن أي استخدام.")
-    print("="*60)
-    confirm = input("هل توافق على هذه الشروط؟ (yes/no): ")
-    if confirm.lower() != "yes":
-        print("❌ تم الإلغاء. لا يمكن استخدام الأداة دون موافقة.")
-        exit() ================================================================
+ ================================================================
 print ("this cod educational purpose only ")
 print ("if you need to told me anything  insta  youssef______4180")
 import requests
 import threading
 import time
 import sys
+import sys
 
+# ============================================
+# STRICT LEGAL DISCLAIMER
+# ============================================
+
+def legal_warning():
+    print("\n" + "="*70)
+    print("⚠️ LEGAL DISCLAIMER ⚠️".center(70))
+    print("="*70)
+    print("""
+This tool is developed for EDUCATIONAL and RESEARCH purposes ONLY.
+
+By using this tool, you agree to:
+1. NOT use it against any system without explicit written permission from the owner.
+2. Be SOLELY responsible for any legal consequences or damages caused by its use.
+3. The developer (Hack1829) is NOT liable for any illegal use of this tool.
+
+According to Tunisian Cybercrime Law (Law No. 57/2018),
+any unauthorized access to information systems is a punishable offense.
+    """)
+    print("="*70)
+    
+    # First confirmation
+    confirm = input("Have you read and understood the disclaimer? (Type 'yes' to agree): ").strip().lower()
+    if confirm not in ["yes", "y"]:
+        print("\n❌ Cancelled. You must agree to the terms to use this tool.")
+        sys.exit()
+    
+    # Second confirmation (written pledge)
+    print("\n📝 Final verification: Type the following exact statement:")
+    print('   "I take full legal responsibility for using this tool"')
+    final_confirm = input("> ").strip()
+    if final_confirm != 'I take full legal responsibility for using this tool':
+        print("\n❌ Cancelled. Incorrect statement typed.")
+        sys.exit()
+    
+    print("\n✅ Agreement accepted. Proceeding...")
+    print("="*70 + "\n")
+
+# Call the warning function
+legal_warning()
+
+# ============================================
+# YOUR MAIN CODE STARTS HERE
+# ============================================
+target = input("🔍 Enter target URL (e.g., http://localhost:8080): ")
+print(f"\n⚠️ You are targeting: {target}")
+print("Remember: You are solely responsible for this action.")
+
+# ==== REST OF YOUR SCRIPT GOES BELOW ====
 # =============================================
 #       USER INPUT SETTINGS
 # =============================================
