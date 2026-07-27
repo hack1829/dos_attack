@@ -3,7 +3,17 @@
 # ⚠️ EDUCATIONAL PURPOSE ONLY ⚠️
 # This script is for learning about DDoS attacks and defense mechanisms.
 # Use it ONLY on your own local server or with explicit permission.
-# ================================================================
+#
+def legal_warning():
+    print("\n" + "="*60)
+    print("⚠️ تحذير قانوني ⚠️")
+    print("هذه الأداة للتعليم فقط. استخدامها دون إذن غير قانوني.")
+    print("أنت مسؤول قانونياً عن أي استخدام.")
+    print("="*60)
+    confirm = input("هل توافق على هذه الشروط؟ (yes/no): ")
+    if confirm.lower() != "yes":
+        print("❌ تم الإلغاء. لا يمكن استخدام الأداة دون موافقة.")
+        exit() ================================================================
 print ("this cod educational purpose only ")
 print ("if you need to told me anything  insta  youssef______4180")
 import requests
